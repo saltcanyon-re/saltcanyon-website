@@ -14,7 +14,7 @@ The public website for SaltCanyon, a Draper, Utah commercial real estate firm wi
 
 - DNS lives in GoDaddy (not in this repo). Never change DNS records. The MX, SPF, DKIM (`google._domainkey`), and DMARC (`_dmarc`) records protect company email.
 - The contact form uses Netlify Forms. Keep `name="contact"`, `data-netlify="true"`, `netlify-honeypot="bot-field"`, the hidden `form-name` input, and the existing field names (`name`, `company`, `email`, `phone`, `topic`, `message`). Submissions are emailed to management@saltcanyon.com. Adding a new `<option>` to the topic list is fine.
-- Tenant and investor portal links go to AppFolio: `https://saltcanyon.appfolio.com/connect/users/sign_in?portfolio_uuid=`.
+- Portal links: tenant login goes to `https://saltcanyon.appfolio.com/connect/users/sign_in?portfolio_uuid=`; investor login goes to AppFolio Investment Management at `https://investors.appfolioim.com/saltcanyon/investor`.
 
 ## Design rules (the owners have been specific)
 
